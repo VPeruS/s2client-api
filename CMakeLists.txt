@@ -27,8 +27,8 @@ set(CMAKE_LIBRARY_OUTPUT_DIRECTORY_RELWITHDEBINFO ${PROJECT_BINARY_DIR}/bin)
 set(CMAKE_ARCHIVE_OUTPUT_DIRECTORY_RELWITHDEBINFO ${PROJECT_BINARY_DIR}/bin)
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY_RELWITHDEBINFO ${PROJECT_BINARY_DIR}/bin)
 
-# Build with c++14 support.
-set(CMAKE_CXX_STANDARD 14)
+# Build with c++20 support.
+set(CMAKE_CXX_STANDARD 20)
 
 # Disable default libraries in visual studio
 if (MSVC)
@@ -99,7 +99,7 @@ add_subdirectory("contrib/civetweb")
 target_compile_options(civetweb-c-library PUBLIC -DUSE_IPV6=1)
 
 # Run protobufs cmake.
-add_subdirectory("contrib/protobuf/cmake")
+add_subdirectory("contrib/protobuf")
 
 # Run ipv6-parse cmake.
 add_subdirectory("contrib/ipv6-parse")
